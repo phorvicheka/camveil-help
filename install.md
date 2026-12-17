@@ -40,9 +40,31 @@ Camveil now appears on the page. You can delete the downloaded file.
 3. Click the Camveil icon next to the address bar. If you do not see it, click the puzzle icon first.
 4. Turn on **Background blur**. It is off at first.
 
+If the Camveil window shows **Use Camveil here** or **Reload tab**, do step 5.
+
 ![A call with a blurred room, and the Camveil window with Background blur turned on](images/install-4-en.png)
 
 Check your own picture in the call before you rely on the blur.
+
+## 5. The first time on another meeting site
+
+The best-known meeting sites work at once. On any other site, such as your company's own meeting page, allow Camveil once:
+
+1. Open the meeting page and click the Camveil icon.
+2. Click **Use Camveil here**. Chrome asks you to confirm: click **Allow**.
+3. Click the Camveil icon again if its window closed, then click **Reload tab**. Camveil does not work on this page until
+   you reload it. If you are in a call, you leave it, so join again.
+4. Turn on your camera.
+
+![First click Use Camveil here, then click Reload tab](images/install-5-en.png)
+
+## Everyday use
+
+- **Change the blur:** move **Blur intensity** at any time, also during a call.
+- **When you step away:** the whole picture is blurred, so your room stays private.
+- **Show an object or a whiteboard:** under **When nobody is in view**, choose the original picture. Your room is then also
+  visible when you step away.
+- **Turn it off:** turn off **Background blur**. Your real room is visible at once.
 
 ## If something is wrong
 
@@ -53,7 +75,7 @@ Check your own picture in the call before you rely on the blur.
 | You cannot turn on Developer mode | Your company or school may manage this Chrome. Use your own computer. |
 | No blur in the call | Reload the call page, then turn the camera on again. |
 | The whole picture is blurred | Wait a few seconds. If it stays, Camveil does not see a person. Move closer and add light. |
-| The window says **Use Camveil here** | Click it, confirm, and reload the page. |
+| The window shows **Use Camveil here** or **Reload tab** | Do step 5. |
 
 More help: [Support](support.md)
 
